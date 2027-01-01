@@ -4,7 +4,7 @@ Cozy Room & Desk Finds affiliate website for GitHub Pages.
 
 ## Files
 - `index.html` — complete responsive website
-- `products.js` — product data; replace launch candidates with verified AliExpress products and affiliate URLs
+- `products.js` — product data; replace launch candidates with verified Admitad partner-store products and affiliate URLs
 - `assets/hero.webp` — website hero image
 - `assets/logo.png` / `assets/logo.webp` — logo
 - `assets/favicon-*.png` — favicons
@@ -33,8 +33,8 @@ In `products.js`, replace a launch candidate with verified fields:
   rating: "4.8",
   orders: "5,000+",
   status: "Verified",
-  affiliateUrl: "https://s.click.aliexpress.com/..."
+  affiliateUrl: "https://ad.admitad.com/g/..."
 }
 ```
 
-Never commit AliExpress API secrets, passwords or private keys to GitHub.
+Never commit Admitad API secrets, passwords or private keys to GitHub.

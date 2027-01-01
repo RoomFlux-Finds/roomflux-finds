@@ -95,8 +95,8 @@ Publish a product only when it passes most of these checks:
 ## Account setup sequence
 1. Connect GitHub and create the `roomflux-finds` repository.
 2. Publish with GitHub Pages and confirm the public URL.
-3. Apply to AliExpress Portals using the live website.
-4. After approval, create Tracking ID and apply for AliExpress API access.
+3. Apply to Banggood and DHgate programs in Admitad using the live website.
+4. After approval, create Admitad affiliate/deep links for verified products.
 5. Connect API credentials through secure storage only; never paste secrets in chat.
 6. Replace launch candidates with verified products and affiliate links.
 7. Create/claim Pinterest business profile and Facebook Page using logo/banner.
@@ -107,5 +107,5 @@ Publish a product only when it passes most of these checks:
 - Show affiliate disclosure on the website and in social posts where required.
 - Do not invent reviews, ratings, discounts, scarcity or personal testing claims.
 - Do not use counterfeit branded or copyrighted character products.
-- Confirm final price and shipping on AliExpress before every campaign.
-- Respect Pinterest, Facebook, GitHub and AliExpress automation/spam rules.
+- Confirm final price and shipping on the partner store before every campaign.
+- Respect Pinterest, Facebook, GitHub, Admitad and partner-store automation/spam rules.

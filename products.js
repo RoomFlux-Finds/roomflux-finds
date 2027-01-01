@@ -1,5 +1,5 @@
 // RoomFlux Finds product data.
-// Replace each launch candidate with a verified AliExpress product after affiliate approval.
+// Replace each launch candidate with a verified Admitad partner-store product after program approval.
 // Required live fields: title, category, description, price, rating, orders, image, affiliateUrl, commissionRate, checkedAt.
 window.ROOMFLUX_PRODUCTS = [
   { id:"monitor-light-bar", title:"Monitor Light Bar for Late-Night Desk Setups", category:"Desk Setup", icon:"💡", gradient:"linear-gradient(135deg,#312e81,#0891b2)", description:"Lights your desk without shining into your eyes or taking up valuable space.", targetPrice:"$15–$30", status:"Launch candidate" },
